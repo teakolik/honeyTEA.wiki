@@ -58,21 +58,8 @@ nano veya benzeri bir editörle honeyTEA.sh dosyamızı açıp, ayarlar bölüm�
 Crontab üzerinde bu scripti 5 dakika, 10 dakika gibi bir aralıkla çalıştırıyoruz.
 
 ## Ayarlar!
-[root@TEAkolik] nano honeyTEA.sh komutu ile scripti düzenlediğiniz zaman aşağıdaki gibi ayarlar bölümünü göreceksiniz.
 
-`### AYARLAR ###`
-`## IP Bloke Süresi Dakika Cinsinden`
-`BANNED_TIME=30`
-`## Cloudflare Üyeliği E-posta Adresi`
-`USER=”e-posta@adresiniz.sh”`
-`## Cloudflare Public Api Key`
-`TOKEN=”CLOUDFLAREPUBLICAPIKEYGIRILECEK”`
-`## IP Ayar Dosyaları Lokasyonları`
-`LINE_FILE=”/etc/local/teakolik/line.dat”`
-`BLACKLIST_FILE=”/etc/local/scripts/blacklist.dat”`
-`## Apache Access Log Dosyanızın Lokasyonu ve Adı`
-`LOG_FILE=”/var/log/httpd/access.log”`
-`### AYARLAR BURADA BİTİYOR! ###`
+`[root@TEAkolik] nano honeyTEA.sh` komutu ile scripti düzenlediğiniz zaman aşağıdaki gibi ayarlar bölümünü göreceksiniz.
 
 BANNED_TIME değeri dakika cinsinden bloke süresini belirtiyor. Ben 30 dakika yaptım ve yeterli olacağını düşünüyorum. Bu süreden sonra script otomatik olarak bloke ettiği ip adresinin blokesini Cloudflare’ye gidip açıyor.
 
